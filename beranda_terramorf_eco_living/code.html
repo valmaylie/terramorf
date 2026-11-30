@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary-container":"#a6a29a","tertiary":"#615e57","surface-dim":"#e0d9d3","surface-bright":"#fff8f3","on-primary":"#ffffff","secondary":"#765841","surface-variant":"#e8e1db","on-surface":"#1e1b17","primary-hover":"#74917E","primary-container":"#8fa998","on-primary-container":"#273e31","secondary-fixed":"#ffdcc2","on-error":"#ffffff","status-unpaid":"#C86D51","error-container":"#ffdad6","on-secondary":"#ffffff","on-tertiary-container":"#3b3933","on-primary-fixed-variant":"#344c3e","surface":"#fff8f3","on-secondary-container":"#785b43","outline-variant":"#c2c8c2","surface-container-low":"#faf2ec","error":"#ba1a1a","surface-tint":"#4c6455","secondary-container":"#fdd5b7","on-tertiary":"#ffffff","primary":"#4c6455","on-background":"#1e1b17","inverse-surface":"#33302c","tertiary-fixed-dim":"#cbc6bd","background":"#fff8f3","surface-container-lowest":"#ffffff","surface-container-highest":"#e8e1db","secondary-fixed-dim":"#e6bfa2","on-tertiary-fixed":"#1d1c16","inverse-primary":"#b2cdbb","on-primary-fixed":"#082014","on-error-container":"#93000a","primary-fixed-dim":"#b2cdbb","outline":"#727973","on-secondary-fixed-variant":"#5c412b","on-tertiary-fixed-variant":"#494740","tertiary-fixed":"#e7e2d9","surface-alabaster":"#FCFBF7","primary-fixed":"#cee9d6","surface-container":"#f4ede6","inverse-on-surface":"#f7efe9","surface-container-high":"#eee7e1","on-secondary-fixed":"#2b1705","bg-canvas":"#F5F1E8","status-paid":"#4A7C59","on-surface-variant":"#424844"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1rem","space-xs":"0.25rem","gutter-mobile":"1rem","space-xl":"2.5rem","space-lg":"1.5rem","gutter":"1.5rem","margin":"2rem","space-sm":"0.5rem","margin-mobile":"1rem"},"fontFamily":{"headline-md":["Plus Jakarta Sans"],"body-md":["Inter"],"body-sm":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"label-data-lg":["JetBrains Mono"],"display-hero":["Plus Jakarta Sans"],"display-hero-mobile":["Plus Jakarta Sans"],"body-lg":["Inter"],"label-data-md":["JetBrains Mono"],"body-emphasis":["Inter"],"headline-sm":["Plus Jakarta Sans"],"label-data-sm":["JetBrains Mono"],"headline-lg":["Plus Jakarta Sans"]},"fontSize":{"headline-md":["22px",{"lineHeight":"28px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-data-lg":["18px",{"lineHeight":"24px","fontWeight":"600"}],"display-hero":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-hero-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"label-data-md":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-emphasis":["14px",{"lineHeight":"22px","fontWeight":"500"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"label-data-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}]}}}}</script></head><body class="bg-bg-canvas font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-alabaster/90 backdrop-blur-md shadow-[0_4px_16px_-2px_rgba(45,42,38,0.04)]"><div class="w-full bg-secondary-container px-margin-mobile lg:px-margin py-space-xs text-center font-body-sm text-body-sm text-on-secondary-container flex items-center justify-center gap-space-sm"><span class="material-symbols-outlined text-[16px]">eco</span><span>Gunakan kode promo <strong class="font-label-data-sm text-label-data-sm uppercase tracking-wide">TERRABARU</strong> untuk diskon ongkir Rp15.000</span></div><div class="h-20 max-w-[1280px] mx-auto px-margin-mobile lg:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm" data-path="beranda" href="#"><img alt="TerraMorf Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAl8SzDExgLlKvkwxpju_TrYOsWDYFU5AHY2wGhGJMfO6rji9fefFOcIdpD-JTlZmScV02qpRdCkSFpnlrpNwqst8Fpek2_z45E0sKP9vP11fxl1E205qre_88yOx8oqLg7evjZhT6Yk4l8h8murSYUyDnhHTGZHr4HYKbHZ9ySn_DLrXdgbYnHOVK_zsHykxmgxesYOmqVFFo1bhiihEpz-TZmlIVJ0wMvROd65BdYDw"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">TerraMorf</span><span class="font-label-data-sm text-label-data-sm text-secondary leading-tight">Eko-Katalog</span></div></a><nav class="hidden xl:flex items-center gap-space-sm" data-active-classes="bg-primary-container text-on-primary-container font-body-emphasis text-body-emphasis rounded-full px-space-md py-space-xs shadow-sm"><a aria-current="page" class="transition-colors bg-primary-container text-on-primary-container font-body-emphasis text-body-emphasis rounded-full px-space-md py-space-xs shadow-sm" data-path="beranda" href="#">Beranda</a><a class="text-on-surface-variant hover:text-on-surface font-body-md text-body-md px-space-md py-space-xs rounded-full transition-colors" data-path="katalog-produk" href="#">Katalog Produk</a><a class="text-on-surface-variant hover:text-on-surface font-body-md text-body-md px-space-md py-space-xs rounded-full transition-colors" data-path="lacak-pesanan-dan-invoice" href="#">Lacak &amp; Invoice</a><a class="text-on-surface-variant hover:text-on-surface font-body-md text-body-md px-space-md py-space-xs rounded-full transition-colors" data-path="informasi-legal" href="#">Informasi Legal</a><a class="text-on-surface-variant hover:text-on-surface font-body-md text-body-md px-space-md py-space-xs rounded-full transition-colors" data-path="admin-dashboard" href="#">Back-Office Admin</a></nav></div><div class="flex items-center gap-space-sm lg:gap-space-md"><div class="hidden md:flex items-center bg-surface-container rounded-full px-space-md py-space-xs"><span class="material-symbols-outlined text-tertiary mr-space-xs text-[18px]">search</span><input class="bg-transparent border-0 outline-none text-on-surface placeholder:text-tertiary font-body-sm text-body-sm w-44 lg:w-56" placeholder="Cari material bambu, wheat straw..." type="search"/></div><a class="relative p-space-sm text-on-surface hover:text-primary transition-colors flex items-center justify-center" data-path="keranjang-belanja" href="#"><span class="material-symbols-outlined">shopping_bag</span><span class="absolute top-1 right-1 bg-status-paid text-on-primary font-label-data-sm text-[10px] w-4 h-4 rounded-full flex items-center justify-center">2</span></a><div class="flex items-center pl-space-xs"><a class="flex items-center gap-space-xs hover:opacity-90 transition-opacity" data-path="profil-pelanggan" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLP3_od2I5GmReSI5EsW61W9vxxMdKI_O7_uAn5U3-XTjTwMduToJmQ0UgfTxOQLzonmoigX1Nzxwr7ikTWmtkV1Yp5IvtBLuDCSVmgs1EK7DoC0lv27E-m5EHuKkowiy_QfSDWISREQdhILS_kW_koQanbkCIs4jQc2dVa2DQSn3iyLbdEa-nxosHGXer2MCpbMmCnzSqkTvhympQIL_-xjkU9RMe779VbYCXcgdB"/><span class="hidden lg:inline font-body-emphasis text-body-emphasis text-on-surface">Rian S.</span></a></div></div></div></header><main class="w-full pt-20 bg-bg-canvas min-h-screen"><div class="flex flex-col w-full">
+<!-- Alert / Top Promo Ribbon Local Banner -->
+<div class="w-full bg-secondary-container px-margin-mobile lg:px-margin py-space-sm shadow-sm">
+<div class="max-w-[1280px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-space-xs text-on-secondary-container">
+<div class="flex items-center gap-space-xs text-center sm:text-left">
+<span class="material-symbols-outlined text-[18px] text-secondary">eco</span>
+<p class="font-body-sm text-body-sm font-medium">
+          🌿 Sambut Gaya Hidup Lestari: Gunakan kode voucer <span class="font-label-data-sm text-label-data-sm bg-surface-alabaster/60 px-2 py-0.5 rounded text-secondary font-bold tracking-wider">TERRABARU</span> untuk potongan ongkir Rp15.000!
+        </p>
+</div>
+<div class="flex items-center gap-space-sm text-secondary font-label-data-sm text-label-data-sm">
+<span class="inline-flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-status-paid"></span> Stok Batch 08 Siap Kirim</span>
+</div>
+</div>
+</div>
+<!-- Hero Section (Japandi Warm Minimalist) -->
+<section class="relative w-full overflow-hidden bg-surface-alabaster">
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-primary-container/20 blur-3xl pointer-events-none"></div>
+<div class="absolute left-1/4 -bottom-32 w-80 h-80 rounded-full bg-secondary-fixed/40 blur-2xl pointer-events-none"></div>
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin pt-space-xl pb-space-xl lg:py-24 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left Editorial Copy -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-2 self-start bg-surface-container px-space-md py-1 rounded-full text-secondary">
+<span class="material-symbols-outlined text-[16px]">nest_eco_leaf</span>
+<span class="font-label-data-sm text-label-data-sm tracking-wider uppercase font-semibold">Desain Japandi Berkelanjutan</span>
+</div>
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight leading-tight">
+            Hidup Minimalis, <br class="hidden sm:inline"/>
+<span class="italic font-light text-primary">Selaras</span> dengan Alam.
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            Peralatan rumah tangga fungsional berdesain modern berbahan komposit serat bambu, sekam gandum alami, dan plastik daur ulang tersertifikasi (rPP/rPET).
+          </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+<a class="inline-flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-hover text-on-primary font-body-emphasis text-body-emphasis px-8 py-3.5 rounded-full shadow-md transition-all hover:shadow-lg transform active:scale-95" href="#katalog-produk-section">
+<span class="material-symbols-outlined text-[20px]">dataset</span>
+<span>Jelajahi 10 Koleksi Ramah Lingkungan</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs bg-surface-container-low hover:bg-surface-container text-secondary font-body-emphasis text-body-emphasis px-6 py-3.5 rounded-full transition-all" data-path="lacak-pesanan-dan-invoice" href="#">
+<span class="material-symbols-outlined text-[20px]">receipt_long</span>
+<span>Lacak Pesanan &amp; Invoice</span>
+</a>
+</div>
+<!-- Trust Badges Bar -->
+<div class="mt-space-lg pt-space-md bg-surface-container-low/70 rounded-xl p-space-md shadow-sm">
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">health_and_safety</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium leading-tight">100% Bebas BPA</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">science</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium leading-tight">Material Terukur</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">package_2</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium leading-tight">Kraft Terurai</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[22px]">published_with_changes</span>
+<span class="font-body-sm text-body-sm text-on-surface font-medium leading-tight">Garansi 3x24 Jam</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Hero Visual Bento -->
+<div class="lg:col-span-5 relative">
+<div class="relative mx-auto max-w-md lg:max-w-none">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-xl bg-surface-container-high relative">
+<img class="w-full h-full object-cover" data-alt="Warm Japandi tabletop setting with natural bamboo fiber lunchbox, wheat straw utensils, ceramic mug, soft linen napkin, and gentle morning sunlight streaming onto beige wooden surface in an eco-conscious modern home." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2BEs07xTj1qDwYEbAxCv1JED21KDaXjVdIrmJMBWpZMNgx9hSh6Oq2kkijQKMF9rT6PZTXf3hJtGVT6-agRP5x5Glo-PMqLdrHSXySYa4OeeNHQ7MwNXRGpfBM3RcCAYc6WDEvL4dza262ZsXcOFIKsOpFQ7LX3lQRBVEWWK_nA9OU16jXYDyWhwIT19nIwGiQGlCd2l399cclDo_IE0wL7iX-znSOoERBhI2bwqG"/>
+<!-- Floating Material Pill Tag -->
+<div class="absolute bottom-5 left-5 right-5 bg-surface-alabaster/90 backdrop-blur-md p-space-md rounded-2xl shadow-lg flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[20px]">compost</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Zero-Virgin Plastic</h3>
+<p class="font-body-sm text-body-sm text-tertiary">100% Terurai &amp; Terbarukan</p>
+</div>
+</div>
+<span class="font-label-data-sm text-label-data-sm bg-primary-container/30 text-on-primary-container px-2.5 py-1 rounded-full font-bold">2025 Eco Series</span>
+</div>
+</div>
+<!-- Overlapping Accent Card -->
+<div class="hidden sm:flex absolute -top-6 -left-8 bg-surface-alabaster p-space-md rounded-2xl shadow-lg flex-col gap-1 z-20">
+<span class="font-label-data-sm text-label-data-sm uppercase tracking-wider text-secondary">Emisi Karbon Tersimpan</span>
+<div class="flex items-baseline gap-2">
+<span class="font-label-data-lg text-label-data-lg text-status-paid font-bold">-4.28 kg</span>
+<span class="font-body-sm text-body-sm text-tertiary">CO2 eq / unit</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Search & Filtering Catalog Section -->
+<section class="w-full py-space-xl" id="katalog-produk-section">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-space-lg">
+<!-- Section Title & Meta Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<div class="inline-flex items-center gap-1 font-label-data-sm text-label-data-sm text-primary uppercase font-semibold mb-1">
+<span class="material-symbols-outlined text-[16px]">inventory</span>
+            Katalog Resmi 10 Produk Terverifikasi
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Koleksi Hunian Lestari TerraMorf</h2>
+<p class="font-body-md text-body-md text-tertiary mt-1">Pilih perlengkapan berdasarkan fungsi ruangan atau spesifikasi bahan komposit alami.</p>
+</div>
+<!-- Quick Live Search Input -->
+<div class="relative w-full md:w-80">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-tertiary">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="w-full pl-10 pr-10 py-2.5 bg-surface-alabaster rounded-full font-body-sm text-body-sm text-on-surface placeholder:text-tertiary shadow-sm focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" id="searchInput" placeholder="Cari bento box, loofah, dispenser..." type="text"/>
+<button class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-tertiary hover:text-on-surface" id="clearSearchBtn">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<!-- Filter Controls Module -->
+<div class="bg-surface-alabaster rounded-2xl p-space-md lg:p-space-lg shadow-sm flex flex-col gap-space-md">
+<!-- Category Room Filter -->
+<div class="flex flex-col sm:flex-row sm:items-center gap-space-sm">
+<span class="font-body-emphasis text-body-emphasis text-on-surface min-w-[120px] flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px] text-secondary">other_houses</span> Ruangan:
+          </span>
+<div class="flex flex-wrap gap-2" id="roomFilterGroup">
+<button class="room-filter-btn px-4 py-1.5 rounded-full font-body-sm text-body-sm transition-all bg-primary-container text-on-primary-container font-semibold shadow-sm" data-room="Semua">Semua</button>
+<button class="room-filter-btn px-4 py-1.5 rounded-full font-body-sm text-body-sm transition-all bg-surface-container-low text-on-surface hover:bg-surface-container" data-room="Dapur">Dapur</button>
+<button class="room-filter-btn px-4 py-1.5 rounded-full font-body-sm text-body-sm transition-all bg-surface-container-low text-on-surface hover:bg-surface-container" data-room="Ruang Makan">Ruang Makan</button>
+<button class="room-filter-btn px-4 py-1.5 rounded-full font-body-sm text-body-sm transition-all bg-surface-container-low text-on-surface hover:bg-surface-container" data-room="Kamar Mandi">Kamar Mandi</button>
+<button class="room-filter-btn px-4 py-1.5 rounded-full font-body-sm text-body-sm transition-all bg-surface-container-low text-on-surface hover:bg-surface-container" data-room="Meja Kerja">Meja Kerja</button>
+</div>
+</div>
+<!-- Material Filter -->
+<div class="flex flex-col sm:flex-row sm:items-center gap-space-sm pt-2">
+<span class="font-body-emphasis text-body-emphasis text-on-surface min-w-[120px] flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px] text-secondary">recycling</span> Material:
+          </span>
+<div class="flex flex-wrap gap-2" id="materialFilterGroup">
+<button class="material-filter-btn px-4 py-1.5 rounded-full font-body-sm text-body-sm transition-all bg-primary-container text-on-primary-container font-semibold shadow-sm" data-material="Semua">Semua</button>
+<button class="material-filter-btn px-4 py-1.5 rounded-full font-body-sm text-body-sm transition-all bg-surface-container-low text-on-surface hover:bg-surface-container" data-material="Serat Bambu">Serat Bambu</button>
+<button class="material-filter-btn px-4 py-1.5 rounded-full font-body-sm text-body-sm transition-all bg-surface-container-low text-on-surface hover:bg-surface-container" data-material="Komposit Gandum">Komposit Gandum</button>
+<button class="material-filter-btn px-4 py-1.5 rounded-full font-body-sm text-body-sm transition-all bg-surface-container-low text-on-surface hover:bg-surface-container" data-material="Daur Ulang rPP/rPET">Daur Ulang rPP/rPET</button>
+<button class="material-filter-btn px-4 py-1.5 rounded-full font-body-sm text-body-sm transition-all bg-surface-container-low text-on-surface hover:bg-surface-container" data-material="Biodegradable">Biodegradable</button>
+</div>
+</div>
+<!-- Result counter and active tag indicator -->
+<div class="flex items-center justify-between pt-2 text-tertiary font-body-sm text-body-sm">
+<div id="filterSummaryText">Menampilkan 10 dari 10 produk ramah lingkungan</div>
+<button class="text-primary hover:text-primary-hover font-medium underline cursor-pointer" id="resetAllFilters">Reset Semua Filter</button>
+</div>
+</div>
+<!-- 10 Product Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-space-md lg:gap-space-lg" id="productGrid">
+<!-- TM-001 -->
+<div class="product-card flex flex-col bg-surface-alabaster rounded-2xl p-space-md shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1" data-code="TM-001" data-material="Serat Bambu" data-name="TerraMorf Bento Box Japandi 2 Tingkat" data-price="95000" data-room="Ruang Makan">
+<div class="relative w-full aspect-square rounded-xl overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Two-tier minimal Japanese styled bento box in pale beige bamboo fiber with organic wooden strap, positioned on a sunlit kitchen countertop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuY2eeiqfLJc4anF9Qf5K8tJBitv0g9OugeLN8vZZuoKzZw_ufo-OVkfV8X7GJWGUBvmyfrwjpzuhDml0PbL5JqL33H6Ny0DrxN4kB0hi4KQFPyrrsyHhYLFyK-oxwiBJH5g3Rml7Y5rMFE-X9ZkMwQZxPgn-GJwbob4GArxvHB-SqxbW0zechA0_sBI8qzeGZWvF4DvQU1xllo9HnsrMF7Rdk8iQ17ANoQAgf-l7X"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-secondary font-label-data-sm text-label-data-sm font-semibold shadow-xs">
+              Serat Bambu
+            </div>
+<div class="absolute top-2.5 right-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2 py-0.5 rounded-md text-on-surface font-label-data-sm text-label-data-sm flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.9</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-tertiary font-label-data-sm text-label-data-sm mb-1">
+<span>SKU: TM-001</span>
+<span class="text-primary font-medium">Ruang Makan</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface line-clamp-2 min-h-[48px] mb-space-xs">
+            TerraMorf Bento Box Japandi 2 Tingkat
+          </h3>
+<div class="mt-auto pt-space-xs flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-tertiary">Harga Satuan</span>
+<span class="font-label-data-lg text-label-data-lg font-bold text-secondary">Rp95.000</span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-2 bg-surface-container hover:bg-surface-container-high text-on-surface text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors" onclick="openSpecModal('TM-001', 'TerraMorf Bento Box Japandi 2 Tingkat', 'Ruang Makan', 'Serat Bambu 60% + rPP Food Grade 40%', 'Rp95.000', 'Kapasitas 1200ml, tahan microwave hingga 110°C, penutup kedap dengan strap silikon elastis.')">
+                Spesifikasi
+              </button>
+<button class="py-2 px-2 bg-primary hover:bg-primary-hover text-on-primary text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors flex items-center justify-center gap-1" onclick="handleAddToCart('TM-001', 'TerraMorf Bento Box Japandi 2 Tingkat')">
+<span class="material-symbols-outlined text-[16px]">add</span> Keranjang
+              </button>
+</div>
+</div>
+</div>
+<!-- TM-002 -->
+<div class="product-card flex flex-col bg-surface-alabaster rounded-2xl p-space-md shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1" data-code="TM-002" data-material="Komposit Gandum" data-name="Set Alat Makan Travel Sendok Garpu Sumpit" data-price="45000" data-room="Ruang Makan">
+<div class="relative w-full aspect-square rounded-xl overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Eco-friendly wheat straw travel cutlery set with spoon, fork, and chopsticks in a matching slim oat-colored protective case on linen cloth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9EIGSpibshDbV-osWvkCilk6JAGJ5w3r6MvRZCOlFRetSxRHeWXdUq7CCGosQv7ct_zQORrwDOGmAse__MwyqjnGzhZcJrC5FHH7pYIwKm0QCWhJgxTJgLd6FDeW7I0OJwvjpWZ-qlF8fiX4sTMfyEFdD57KiRIpF876xNWmsyn3P_l5aWnrhkbd7szld6aSgBVHIPrO9Lxi-r5DQ7z6sQsjnYqpWQoBhmgWB4GDc"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-secondary font-label-data-sm text-label-data-sm font-semibold shadow-xs">
+              Komposit Gandum
+            </div>
+<div class="absolute top-2.5 right-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2 py-0.5 rounded-md text-on-surface font-label-data-sm text-label-data-sm flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.8</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-tertiary font-label-data-sm text-label-data-sm mb-1">
+<span>SKU: TM-002</span>
+<span class="text-primary font-medium">Ruang Makan</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface line-clamp-2 min-h-[48px] mb-space-xs">
+            Set Alat Makan Travel Sendok Garpu Sumpit
+          </h3>
+<div class="mt-auto pt-space-xs flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-tertiary">Harga Satuan</span>
+<span class="font-label-data-lg text-label-data-lg font-bold text-secondary">Rp45.000</span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-2 bg-surface-container hover:bg-surface-container-high text-on-surface text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors" onclick="openSpecModal('TM-002', 'Set Alat Makan Travel Sendok Garpu Sumpit', 'Ruang Makan', 'Natural Wheat Straw Composite (70%)', 'Rp45.000', 'Terdiri dari sendok, garpu, sumpit, dan wadah higienis. Bobot ultra ringan 75g.')">
+                Spesifikasi
+              </button>
+<button class="py-2 px-2 bg-primary hover:bg-primary-hover text-on-primary text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors flex items-center justify-center gap-1" onclick="handleAddToCart('TM-002', 'Set Alat Makan Travel Sendok Garpu Sumpit')">
+<span class="material-symbols-outlined text-[16px]">add</span> Keranjang
+              </button>
+</div>
+</div>
+</div>
+<!-- TM-003 -->
+<div class="product-card flex flex-col bg-surface-alabaster rounded-2xl p-space-md shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1" data-code="TM-003" data-material="Daur Ulang rPP/rPET" data-name="Toples Penyimpanan Kedap Udara 1200ml" data-price="78000" data-room="Dapur">
+<div class="relative w-full aspect-square rounded-xl overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Translucent airtight storage food container made of recycled rPET filled with dry coffee beans, topped with a natural bamboo sealing lid in Scandinavian pantry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK4tK_yx40q9NbfA8l7ZgBhi2lb7i3II3dvSx5QC2HxfYc1466VoMsmA2dH3wj4q_cxNtJP0qb1-jSYI6CJ3LKqtw29SxM8Kc4egVKGtkxmpoK7YgTj77big761lOyutpXPShXGqZhXqdmX1WoAcWpFiDNu7V46a8Psicky10ldSv1DqJlx2AlTrmJ-wEe4p1OaAmB5E0dENgbm8NTg-z2SB9iehsmRgMgGg4jIasM"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-secondary font-label-data-sm text-label-data-sm font-semibold shadow-xs">
+              Daur Ulang rPP/rPET
+            </div>
+<div class="absolute top-2.5 right-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2 py-0.5 rounded-md text-on-surface font-label-data-sm text-label-data-sm flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.9</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-tertiary font-label-data-sm text-label-data-sm mb-1">
+<span>SKU: TM-003</span>
+<span class="text-primary font-medium">Dapur</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface line-clamp-2 min-h-[48px] mb-space-xs">
+            Toples Penyimpanan Kedap Udara 1200ml
+          </h3>
+<div class="mt-auto pt-space-xs flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-tertiary">Harga Satuan</span>
+<span class="font-label-data-lg text-label-data-lg font-bold text-secondary">Rp78.000</span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-2 bg-surface-container hover:bg-surface-container-high text-on-surface text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors" onclick="openSpecModal('TM-003', 'Toples Penyimpanan Kedap Udara 1200ml', 'Dapur', 'Post-Consumer Recycled rPET (85%) &amp; Tutup Bambu', 'Rp78.000', 'Segel silikon food-grade ganda mempertahankan kerenyahan bahan kering hingga 6 bulan.')">
+                Spesifikasi
+              </button>
+<button class="py-2 px-2 bg-primary hover:bg-primary-hover text-on-primary text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors flex items-center justify-center gap-1" onclick="handleAddToCart('TM-003', 'Toples Penyimpanan Kedap Udara 1200ml')">
+<span class="material-symbols-outlined text-[16px]">add</span> Keranjang
+              </button>
+</div>
+</div>
+</div>
+<!-- TM-004 -->
+<div class="product-card flex flex-col bg-surface-alabaster rounded-2xl p-space-md shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1" data-code="TM-004" data-material="Serat Bambu" data-name="Mangkuk Saji Minimalis Sage Series Set 2 pcs" data-price="88000" data-room="Ruang Makan">
+<div class="relative w-full aspect-square rounded-xl overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Two muted sage green matte textured serving bowls nested together on an organic wooden dining table with fresh greens and sourdough bread." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgOcpRdWAdByOT1Ue3SQ0aVdRNOQ4DM9OHzGR1sTfxvQHynqKwrZLO6nErCXwnxGHfuLnYW_xkRNG62aPX1a764l05mT66JkUATOKQWk5JGfuM4PT28CK-rZibzEreMzsq2DrbETJtbF8sbWCzXxxE2eBPwPa48YNBTJxCOJwmy8ejCIfkh2JkA72eHmpR9XmNiPTEdKICArueq9M0U4lEWmSBjXaybH_ILeYXHDaU"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-secondary font-label-data-sm text-label-data-sm font-semibold shadow-xs">
+              Serat Bambu
+            </div>
+<div class="absolute top-2.5 right-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2 py-0.5 rounded-md text-on-surface font-label-data-sm text-label-data-sm flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.8</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-tertiary font-label-data-sm text-label-data-sm mb-1">
+<span>SKU: TM-004</span>
+<span class="text-primary font-medium">Ruang Makan</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface line-clamp-2 min-h-[48px] mb-space-xs">
+            Mangkuk Saji Minimalis Sage Series Set 2 pcs
+          </h3>
+<div class="mt-auto pt-space-xs flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-tertiary">Harga Satuan</span>
+<span class="font-label-data-lg text-label-data-lg font-bold text-secondary">Rp88.000</span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-2 bg-surface-container hover:bg-surface-container-high text-on-surface text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors" onclick="openSpecModal('TM-004', 'Mangkuk Saji Minimalis Sage Series Set 2 pcs', 'Ruang Makan', 'Bambu Alami Terkompresi &amp; Resin Berbasis Tanaman', 'Rp88.000', 'Diameter 18cm dan 15cm. Finishing matte anti-gores, aman mesin cuci piring (top rack).')">
+                Spesifikasi
+              </button>
+<button class="py-2 px-2 bg-primary hover:bg-primary-hover text-on-primary text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors flex items-center justify-center gap-1" onclick="handleAddToCart('TM-004', 'Mangkuk Saji Minimalis Sage Series Set 2 pcs')">
+<span class="material-symbols-outlined text-[16px]">add</span> Keranjang
+              </button>
+</div>
+</div>
+</div>
+<!-- TM-005 -->
+<div class="product-card flex flex-col bg-surface-alabaster rounded-2xl p-space-md shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1" data-code="TM-005" data-material="Biodegradable" data-name="Sikat Cuci Piring Gagang Panjang Alami" data-price="38000" data-room="Dapur">
+<div class="relative w-full aspect-square rounded-xl overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Ergonomic wooden dish brush with long solid beechwood handle and natural sisal plant fiber bristles beside a clean ceramic sink." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdbrlPkqApJ104zd0hSVDr8NoME-pDcCAo-ZNUmyS-pgKPsDlRWwjZuHHvl1HFjBU73ctQz9ECLYKPR2BvQIcE5a4TfFkVhG9KVd0S5b03LzMRi0nBq9ocI5l01DZDVsvbgkdl-Zptw2irc-ZwYauhXEZYy50a6vYpYGTmJsXM17RxyBgeo4CdHRTahkXzn17Axjhfsw2-9syoY8QnujXBM4iTcoZxNporU00JQWYV"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-secondary font-label-data-sm text-label-data-sm font-semibold shadow-xs">
+              Biodegradable
+            </div>
+<div class="absolute top-2.5 right-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2 py-0.5 rounded-md text-on-surface font-label-data-sm text-label-data-sm flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.7</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-tertiary font-label-data-sm text-label-data-sm mb-1">
+<span>SKU: TM-005</span>
+<span class="text-primary font-medium">Dapur</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface line-clamp-2 min-h-[48px] mb-space-xs">
+            Sikat Cuci Piring Gagang Panjang Alami
+          </h3>
+<div class="mt-auto pt-space-xs flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-tertiary">Harga Satuan</span>
+<span class="font-label-data-lg text-label-data-lg font-bold text-secondary">Rp38.000</span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-2 bg-surface-container hover:bg-surface-container-high text-on-surface text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors" onclick="openSpecModal('TM-005', 'Sikat Cuci Piring Gagang Panjang Alami', 'Dapur', 'Kayu Beech FSC Certified &amp; Bulu Sisal Nabati', 'Rp38.000', 'Dapat dikomposkan 100% setelah habis masa pakai. Kepala sikat dapat dilepas pasang.')">
+                Spesifikasi
+              </button>
+<button class="py-2 px-2 bg-primary hover:bg-primary-hover text-on-primary text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors flex items-center justify-center gap-1" onclick="handleAddToCart('TM-005', 'Sikat Cuci Piring Gagang Panjang Alami')">
+<span class="material-symbols-outlined text-[16px]">add</span> Keranjang
+              </button>
+</div>
+</div>
+</div>
+<!-- TM-006 -->
+<div class="product-card flex flex-col bg-surface-alabaster rounded-2xl p-space-md shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1" data-code="TM-006" data-material="Biodegradable" data-name="Spons Cuci Piring Serat Loofah Organik 3 pcs" data-price="32000" data-room="Dapur">
+<div class="relative w-full aspect-square rounded-xl overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Three dried natural organic loofah dish scrubbers tied with unbleached cotton twine resting on a warm terra cotta tray." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRUlN0fEyA_RqELZctRoGxjPpmYfyXaJYLpcD0K7vdX9P7Uce60JXYVYTCzjd9fhKjva8eCTxPI-1p7VODKg7UHa3T8dweRjmmQdZd6t-qL-RXL8rx5tUrWoOzvIT51Kp0CkAmEAi8lMS9S4ZfBl5QqJbpC4FNvCt-UJbxG6PHvK0hFQYq58abX95ez-ZhjwkDzN2gQ2immmx64O5ZiHDECbCn77hzFSkqR8V5P7I1"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-secondary font-label-data-sm text-label-data-sm font-semibold shadow-xs">
+              Biodegradable
+            </div>
+<div class="absolute top-2.5 right-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2 py-0.5 rounded-md text-on-surface font-label-data-sm text-label-data-sm flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.9</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-tertiary font-label-data-sm text-label-data-sm mb-1">
+<span>SKU: TM-006</span>
+<span class="text-primary font-medium">Dapur</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface line-clamp-2 min-h-[48px] mb-space-xs">
+            Spons Cuci Piring Serat Loofah Organik 3 pcs
+          </h3>
+<div class="mt-auto pt-space-xs flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-tertiary">Harga Satuan</span>
+<span class="font-label-data-lg text-label-data-lg font-bold text-secondary">Rp32.000</span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-2 bg-surface-container hover:bg-surface-container-high text-on-surface text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors" onclick="openSpecModal('TM-006', 'Spons Cuci Piring Serat Loofah Organik 3 pcs', 'Dapur', '100% Buah Gambas Kering (Luffa aegyptiaca)', 'Rp32.000', 'Bebas mikroplastik. Mengembang seketika terkena air, efektif membersihkan tanpa menggores teflon.')">
+                Spesifikasi
+              </button>
+<button class="py-2 px-2 bg-primary hover:bg-primary-hover text-on-primary text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors flex items-center justify-center gap-1" onclick="handleAddToCart('TM-006', 'Spons Cuci Piring Serat Loofah Organik 3 pcs')">
+<span class="material-symbols-outlined text-[16px]">add</span> Keranjang
+              </button>
+</div>
+</div>
+</div>
+<!-- TM-007 -->
+<div class="product-card flex flex-col bg-surface-alabaster rounded-2xl p-space-md shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1" data-code="TM-007" data-material="Komposit Gandum" data-name="Dispenser Sabun Cair Refillable 500ml" data-price="85000" data-room="Kamar Mandi">
+<div class="relative w-full aspect-square rounded-xl overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Minimalist cylindrical wheat straw liquid soap dispenser with brushed bronze pump sitting on a polished limestone bathroom vanity shelf." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCy5lovc9s0Dza6QiapyaTAPdS4UzRl0V58g7yePXxUgVsIqjmoHRKS5pt8PZ-wvGHrKrcBA17029c-c0pO-51P5FNEgcsMTYzgxPv2n9dRPLc3mlXPhFWZ04zV_wY9dnxOqm295WK7rD5ndTNLgJlS8C8yNFAr04bpLBA91L1PPIOHhbYzp17nRaYxvw2LikzbE_pmMLpP8r08_71BGGQH7-rG_DUv-T3rVJGdm-iT"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-secondary font-label-data-sm text-label-data-sm font-semibold shadow-xs">
+              Komposit Gandum
+            </div>
+<div class="absolute top-2.5 right-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2 py-0.5 rounded-md text-on-surface font-label-data-sm text-label-data-sm flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.8</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-tertiary font-label-data-sm text-label-data-sm mb-1">
+<span>SKU: TM-007</span>
+<span class="text-primary font-medium">Kamar Mandi</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface line-clamp-2 min-h-[48px] mb-space-xs">
+            Dispenser Sabun Cair Refillable 500ml
+          </h3>
+<div class="mt-auto pt-space-xs flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-tertiary">Harga Satuan</span>
+<span class="font-label-data-lg text-label-data-lg font-bold text-secondary">Rp85.000</span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-2 bg-surface-container hover:bg-surface-container-high text-on-surface text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors" onclick="openSpecModal('TM-007', 'Dispenser Sabun Cair Refillable 500ml', 'Kamar Mandi', 'Sekam Gandum Alami &amp; Katup Pegas Tahan Karat', 'Rp85.000', 'Mekanisme pompa presisi 1.2ml per pompa. Tahan lembap tinggi tanpa jamur.')">
+                Spesifikasi
+              </button>
+<button class="py-2 px-2 bg-primary hover:bg-primary-hover text-on-primary text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors flex items-center justify-center gap-1" onclick="handleAddToCart('TM-007', 'Dispenser Sabun Cair Refillable 500ml')">
+<span class="material-symbols-outlined text-[16px]">add</span> Keranjang
+              </button>
+</div>
+</div>
+</div>
+<!-- TM-008 -->
+<div class="product-card flex flex-col bg-surface-alabaster rounded-2xl p-space-md shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1" data-code="TM-008" data-material="Komposit Gandum" data-name="Wadah Sikat Gigi &amp; Kumur Minimalis" data-price="48000" data-room="Kamar Mandi">
+<div class="relative w-full aspect-square rounded-xl overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Warm organic wheat fiber toothbrush holder and matching rinse tumbler with drainage base on a calm cream-colored travertine tile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPZjpQ-0UEO-rncp5ZSSohjb4DJmMLzPz_ilJ_Lymyh4Qti7BNpCP1Jp-5QsoWDyL7d68Z1wp6KLbCumliKjGOL4kJUYGkIPfBLSu48BL4iV51bAijzw0m8F-zuJbrTGYhKTk_HymKC7QL0nmpRgHsg8Rp7orFVbhYQ_sI6t89PupfXfVv5HnLKWZO68usFI0b7a7bNIPsGXwDHv5eZDuvOuwfsCJ466PxuEz9wEJR"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-secondary font-label-data-sm text-label-data-sm font-semibold shadow-xs">
+              Komposit Gandum
+            </div>
+<div class="absolute top-2.5 right-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2 py-0.5 rounded-md text-on-surface font-label-data-sm text-label-data-sm flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.7</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-tertiary font-label-data-sm text-label-data-sm mb-1">
+<span>SKU: TM-008</span>
+<span class="text-primary font-medium">Kamar Mandi</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface line-clamp-2 min-h-[48px] mb-space-xs">
+            Wadah Sikat Gigi &amp; Kumur Minimalis
+          </h3>
+<div class="mt-auto pt-space-xs flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-tertiary">Harga Satuan</span>
+<span class="font-label-data-lg text-label-data-lg font-bold text-secondary">Rp48.000</span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-2 bg-surface-container hover:bg-surface-container-high text-on-surface text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors" onclick="openSpecModal('TM-008', 'Wadah Sikat Gigi &amp; Kumur Minimalis', 'Kamar Mandi', 'Serat Sekam Gandum &amp; Kaki Karet Berkelanjutan', 'Rp48.000', 'Dilengkapi lubang drainase anti endapan air, kapasitas 2 sikat gigi plus 1 pasta gigi.')">
+                Spesifikasi
+              </button>
+<button class="py-2 px-2 bg-primary hover:bg-primary-hover text-on-primary text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors flex items-center justify-center gap-1" onclick="handleAddToCart('TM-008', 'Wadah Sikat Gigi &amp; Kumur Minimalis')">
+<span class="material-symbols-outlined text-[16px]">add</span> Keranjang
+              </button>
+</div>
+</div>
+</div>
+<!-- TM-009 -->
+<div class="product-card flex flex-col bg-surface-alabaster rounded-2xl p-space-md shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1" data-code="TM-009" data-material="Daur Ulang rPP/rPET" data-name="Desk Organizer Sekat Modular" data-price="115000" data-room="Meja Kerja">
+<div class="relative w-full aspect-square rounded-xl overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Modular warm gray desk organizer made from recycled polymers holding brass stationery, notebook, and phone on a calm minimalist oak work desk." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrjlLjP1wd2HMdTB7VnM68uAXPdWr7hX1DolmXKXIpYyNUTwPPMYlPo6HYVhwX2vG2x3QexyfMnwp-lO6diLkopccwnYv8RRTag_Z6GMMyAwZkhFDX8MFecsI6mO5B5IUxl2Zcq0iE8ogFDgs_gWK5-HR95h3ekromnddAhbOHDrGaJ919HU40fhVS_QMr6wYyQzd6sbcJ4IB1cGVYcpuU-UBCj8V49fwfloFkD71I"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-secondary font-label-data-sm text-label-data-sm font-semibold shadow-xs">
+              Daur Ulang rPP/rPET
+            </div>
+<div class="absolute top-2.5 right-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2 py-0.5 rounded-md text-on-surface font-label-data-sm text-label-data-sm flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.9</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-tertiary font-label-data-sm text-label-data-sm mb-1">
+<span>SKU: TM-009</span>
+<span class="text-primary font-medium">Meja Kerja</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface line-clamp-2 min-h-[48px] mb-space-xs">
+            Desk Organizer Sekat Modular
+          </h3>
+<div class="mt-auto pt-space-xs flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-tertiary">Harga Satuan</span>
+<span class="font-label-data-lg text-label-data-lg font-bold text-secondary">Rp115.000</span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-2 bg-surface-container hover:bg-surface-container-high text-on-surface text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors" onclick="openSpecModal('TM-009', 'Desk Organizer Sekat Modular', 'Meja Kerja', '100% Upcycled Polypropylene Industrial Post-Waste', 'Rp115.000', '3 kompartemen modular yang dapat dipadupadankan. Tahan benturan dan bertekstur matte stone.')">
+                Spesifikasi
+              </button>
+<button class="py-2 px-2 bg-primary hover:bg-primary-hover text-on-primary text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors flex items-center justify-center gap-1" onclick="handleAddToCart('TM-009', 'Desk Organizer Sekat Modular')">
+<span class="material-symbols-outlined text-[16px]">add</span> Keranjang
+              </button>
+</div>
+</div>
+</div>
+<!-- TM-010 -->
+<div class="product-card flex flex-col bg-surface-alabaster rounded-2xl p-space-md shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1" data-code="TM-010" data-material="Biodegradable" data-name="Tatakan Gelas &amp; Teko Serat Gabus Set 4 pcs" data-price="55000" data-room="Meja Kerja">
+<div class="relative w-full aspect-square rounded-xl overflow-hidden bg-surface-container mb-space-sm">
+<img class="w-full h-full object-cover" data-alt="Set of 4 natural compressed cork drink coasters with subtle geometric debossed lines arranged neatly beside a steaming ceramic mug on a studio desk." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC31ekDLQ2SLDsyxvBri9A20Nq7y3p-OmIfmmQZjfzzKd5Ijq7EZoEIepBZ5JGsiqm83tSxmPLYkYw-xAXdr-qP7AJhy36BP-C79AbOLMJsa2VIpiej_sJOoIBrhxA-4-7OinziR4NKDYTUBKW0nFQYlEviHzCI9LG7jK6Qc3hO09PsWgI3LMkKti6ACgww1Yv67rk13kORipNmiu3GGS1FG6Z0boCVSXDMh8C_bcOX"/>
+<div class="absolute top-2.5 left-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2.5 py-1 rounded-full text-secondary font-label-data-sm text-label-data-sm font-semibold shadow-xs">
+              Biodegradable
+            </div>
+<div class="absolute top-2.5 right-2.5 bg-surface-alabaster/90 backdrop-blur-sm px-2 py-0.5 rounded-md text-on-surface font-label-data-sm text-label-data-sm flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-secondary fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.8</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-tertiary font-label-data-sm text-label-data-sm mb-1">
+<span>SKU: TM-010</span>
+<span class="text-primary font-medium">Meja Kerja</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface line-clamp-2 min-h-[48px] mb-space-xs">
+            Tatakan Gelas &amp; Teko Serat Gabus Set 4 pcs
+          </h3>
+<div class="mt-auto pt-space-xs flex flex-col gap-space-sm">
+<div class="flex items-baseline justify-between">
+<span class="font-body-sm text-body-sm text-tertiary">Harga Satuan</span>
+<span class="font-label-data-lg text-label-data-lg font-bold text-secondary">Rp55.000</span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-2 bg-surface-container hover:bg-surface-container-high text-on-surface text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors" onclick="openSpecModal('TM-010', 'Tatakan Gelas &amp; Teko Serat Gabus Set 4 pcs', 'Meja Kerja', 'Natural Harvested Oak Bark Cork (100% Organik)', 'Rp55.000', 'Ketebalan 6mm, peredam panas hingga 140°C, melindungi permukaan kayu meja dari bercak cairan.')">
+                Spesifikasi
+              </button>
+<button class="py-2 px-2 bg-primary hover:bg-primary-hover text-on-primary text-center rounded-lg font-body-sm text-body-sm font-medium transition-colors flex items-center justify-center gap-1" onclick="handleAddToCart('TM-010', 'Tatakan Gelas &amp; Teko Serat Gabus Set 4 pcs')">
+<span class="material-symbols-outlined text-[16px]">add</span> Keranjang
+              </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Zero Result Fallback -->
+<div class="hidden bg-surface-alabaster rounded-2xl p-space-xl text-center flex-col items-center justify-center gap-space-sm" id="noProductsFound">
+<span class="material-symbols-outlined text-[48px] text-tertiary">filter_alt_off</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Tidak Ada Produk yang Cocok</h3>
+<p class="font-body-md text-body-md text-tertiary max-w-md">Kombinasi kata kunci pencarian atau filter yang Anda pilih tidak menemukan produk yang sesuai di koleksi TerraMorf.</p>
+<button class="mt-space-sm px-6 py-2.5 rounded-full bg-primary text-on-primary font-body-emphasis text-body-emphasis hover:bg-primary-hover transition-colors" onclick="resetFiltersProgrammatic()">Kembalikan Semua Filter</button>
+</div>
+</div>
+</section>
+<!-- Sustainability Section: Nilai Keberlanjutan TerraMorf -->
+<section class="w-full bg-surface-container-low py-space-xl lg:py-24">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="max-w-xl">
+<div class="inline-flex items-center gap-1.5 font-label-data-sm text-label-data-sm text-secondary uppercase font-semibold mb-2">
+<span class="material-symbols-outlined text-[16px]">cycle</span>
+            Tanggung Jawab Lingkungan
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Nilai Keberlanjutan TerraMorf</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+            Kami meyakini bahwa keindahan Japandi sejati bukan sekadar kesederhanaan visual, melainkan transparansi penuh atas rantai pasok dan dampak bumi.
+          </p>
+</div>
+<div class="flex items-center gap-space-md bg-surface-alabaster p-space-md rounded-2xl shadow-sm">
+<div class="text-right">
+<div class="font-label-data-lg text-label-data-lg font-bold text-status-paid">100% Lolos Uji</div>
+<div class="font-body-sm text-body-sm text-tertiary">Standar Bebas Logam Berat &amp; BPA</div>
+</div>
+<span class="material-symbols-outlined text-primary text-[32px]">verified_user</span>
+</div>
+</div>
+<!-- 3 Pillars Grid with Inline Visualizations -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Pillar 1: Siklus Daur Ulang Tertutup -->
+<div class="bg-surface-alabaster rounded-2xl p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-on-primary-fixed mb-2">
+<span class="material-symbols-outlined text-[26px]">all_inclusive</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Siklus Daur Ulang Terukur</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Setiap produk dirancang untuk siklus hidup tertutup (*closed-loop*). Sekam gandum dan serat bambu dapat terurai secara biologis (*compostable*), sementara komponen rPP/rPET dapat digiling ulang menjadi bahan baku baru.
+            </p>
+</div>
+<!-- Circular Metric Chart SVG -->
+<div class="mt-space-lg pt-space-md border-t border-tertiary-container/30 flex items-center gap-space-md">
+<svg class="w-16 h-16 transform -rotate-90 flex-shrink-0" viewbox="0 0 36 36">
+<path class="text-surface-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path class="text-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="88, 100" stroke-linecap="round" stroke-width="3.5"></path>
+<text class="font-label-data-sm text-[8px] fill-current text-on-surface font-bold text-anchor-middle" text-anchor="middle" transform="rotate(90 18 18)" x="18" y="20.5">88%</text>
+</svg>
+<div class="text-on-surface-variant font-body-sm text-body-sm leading-tight">
+              Bahan baku terurai alami &amp; mudah didaur ulang kembali.
+            </div>
+</div>
+</div>
+<!-- Pillar 2: Jejak Karbon Rendah -->
+<div class="bg-surface-alabaster rounded-2xl p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed mb-2">
+<span class="material-symbols-outlined text-[26px]">co2</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Jejak Karbon Terkompensasi</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Proses pencetakan bertekanan termal rendah menghemat hingga 42% energi jika dibandingkan injeksi plastik konvensional. Seluruh kemasan ekspedisi menggunakan kertas kraft terurai bebas pita plastik sintetis.
+            </p>
+</div>
+<!-- Carbon Sparkline Card -->
+<div class="mt-space-lg pt-space-md border-t border-tertiary-container/30 flex flex-col gap-1">
+<div class="flex items-center justify-between font-label-data-sm text-label-data-sm">
+<span class="text-tertiary">Reduksi Emisi Manufaktur</span>
+<span class="text-status-paid font-bold">-42% vs Virgin Plastik</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-2.5 overflow-hidden">
+<div class="bg-status-paid h-2.5 rounded-full" style="width: 76%"></div>
+</div>
+<span class="font-body-sm text-[11px] text-tertiary">Tercatat dalam audit keberlanjutan tahun fiskal 2024.</span>
+</div>
+</div>
+<!-- Pillar 3: Etika Pengrajin Lokal & Fair Trade -->
+<div class="bg-surface-alabaster rounded-2xl p-space-lg shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-primary-container/30 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-[26px]">handshake</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Etika Pengrajin &amp; Petani Lokal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Bahan sekam gandum dan serat bambu dibeli langsung dari serikat tani dengan upah layak di atas ambang minimum (*living wage*). Memberdayakan 12 komunitas perajin lokal di Jawa Barat dan Yogyakarta.
+            </p>
+</div>
+<!-- Artisan Badge Metric -->
+<div class="mt-space-lg pt-space-md border-t border-tertiary-container/30 flex items-center justify-between">
+<div class="flex -space-x-2 overflow-hidden">
+<div class="inline-block h-8 w-8 rounded-full ring-2 ring-surface-alabaster bg-secondary-container text-secondary flex items-center justify-center font-bold text-xs">YG</div>
+<div class="inline-block h-8 w-8 rounded-full ring-2 ring-surface-alabaster bg-primary-fixed text-primary flex items-center justify-center font-bold text-xs">BD</div>
+<div class="inline-block h-8 w-8 rounded-full ring-2 ring-surface-alabaster bg-surface-container-high text-tertiary flex items-center justify-center font-bold text-xs">+10</div>
+</div>
+<span class="font-label-data-sm text-label-data-sm text-secondary font-semibold">12 Sentra Komunitas Tani</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Customer Reviews & Social Proof -->
+<section class="w-full py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-space-lg">
+<div class="text-center max-w-2xl mx-auto flex flex-col items-center">
+<span class="font-label-data-sm text-label-data-sm uppercase tracking-wider text-primary font-semibold mb-1">Ulasan Pengguna</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Kisah Ketenangan dari Konsumen Kami</h2>
+<p class="font-body-md text-body-md text-tertiary mt-2">Bagaimana perabot Japandi sirkular mengubah ritual keseharian mereka di rumah.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Review 1 -->
+<div class="bg-surface-alabaster p-space-lg rounded-2xl shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center text-secondary gap-0.5">
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Bento Box serat bambunya kokoh sekali dan tidak meninggalkan bekas minyak cabai sama sekali. Sangat pas untuk bekal kantor, estetikanya bikin meja kerja terlihat tenang."
+            </p>
+</div>
+<div class="pt-space-md mt-space-md border-t border-tertiary-container/20 flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-on-primary-fixed font-headline-sm">DA</div>
+<div>
+<div class="font-body-emphasis text-body-emphasis text-on-surface">Dian Arisandi</div>
+<div class="font-body-sm text-body-sm text-tertiary">Verified Buyer • Bento Box TM-001</div>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-alabaster p-space-lg rounded-2xl shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center text-secondary gap-0.5">
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Senang sekali akhirnya menemukan alternatif spons dapur yang 100% loofah alami. Busa sabun tetap berlimpah dan tidak ada serpihan mikroplastik yang lari ke saluran air."
+            </p>
+</div>
+<div class="pt-space-md mt-space-md border-t border-tertiary-container/20 flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center font-bold text-on-secondary-fixed font-headline-sm">HW</div>
+<div>
+<div class="font-body-emphasis text-body-emphasis text-on-surface">Hendri Wicaksono</div>
+<div class="font-body-sm text-body-sm text-tertiary">Verified Buyer • Spons Loofah TM-006</div>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-alabaster p-space-lg rounded-2xl shadow-sm flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center text-secondary gap-0.5">
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Pengiriman sangat rapi dengan kardus kraft tanpa bubble wrap plastik sama sekali. Invoice digitalnya jelas dan transparan hingga rincian PPN 11%."
+            </p>
+</div>
+<div class="pt-space-md mt-space-md border-t border-tertiary-container/20 flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-tertiary font-headline-sm">SN</div>
+<div>
+<div class="font-body-emphasis text-body-emphasis text-on-surface">Sarah Nurhaliza</div>
+<div class="font-body-sm text-body-sm text-tertiary">Verified Buyer • Desk Organizer TM-009</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- WhatsApp Consultation & Custom Eco-Gift Banner -->
+<section class="w-full pb-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+<div class="relative bg-surface rounded-3xl p-space-lg lg:p-12 shadow-sm overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-space-xl">
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-primary-container/20 blur-2xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-sm max-w-2xl relative z-10">
+<div class="inline-flex items-center gap-2 self-start bg-secondary-container px-space-md py-1 rounded-full text-on-secondary-container">
+<span class="material-symbols-outlined text-[18px]">card_giftcard</span>
+<span class="font-label-data-sm text-label-data-sm font-semibold uppercase tracking-wider">Layanan Korporasi &amp; Suvenir Hamper</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Butuh Paket Kado Hijau atau Suvenir Custom?
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Konsultasikan kebutuhan bingkisan ramah lingkungan untuk pernikahan, acara kantor, atau paket onboarding karyawan. Tersedia layanan grafir nama dengan laser ramah lingkungan dan kartu pesan kertas daur ulang berbenih tanaman.
+          </p>
+<div class="flex flex-wrap items-center gap-space-md pt-2 text-tertiary font-body-sm text-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-status-paid">check_circle</span> Minimum Pemesanan Mulai 25 Pax</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-status-paid">check_circle</span> Katalog Hampers Eksklusif 2025</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row lg:flex-col gap-space-sm w-full lg:w-auto relative z-10 flex-shrink-0">
+<a class="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white px-8 py-3.5 rounded-full font-body-emphasis text-body-emphasis shadow-md transition-all hover:scale-105 active:scale-95 text-center" href="https://wa.me/6281234567890?text=Halo%20TerraMorf,%20saya%20ingin%20konsultasi%20custom%20gift%20eco-living." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[22px]">chat</span>
+<span>Konsultasi via WhatsApp</span>
+</a>
+<button class="inline-flex items-center justify-center gap-2 bg-surface-container hover:bg-surface-container-high text-on-surface px-6 py-3.5 rounded-full font-body-emphasis text-body-emphasis transition-all text-center" onclick="copyConsultationEmail()">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+<span id="emailBtnText">Unduh Panduan Hampers (PDF)</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Product Specification Modal (Level 3 Scrim) -->
+<div class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-on-surface/50 backdrop-blur-sm transition-opacity duration-300" id="specModal">
+<div class="bg-surface-alabaster rounded-3xl max-w-lg w-full p-space-lg shadow-2xl relative flex flex-col gap-space-md animate-in fade-in zoom-in-95 duration-200">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-data-sm text-label-data-sm text-primary uppercase font-bold tracking-wider" id="modalSku">TM-001</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-0.5" id="modalTitle">Nama Produk</h3>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-tertiary hover:text-on-surface transition-colors" onclick="closeSpecModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-xs font-body-sm text-body-sm">
+<div class="flex justify-between py-1 border-b border-tertiary-container/20">
+<span class="text-tertiary">Kategori Ruangan:</span>
+<span class="font-medium text-on-surface" id="modalRoom">Ruang Makan</span>
+</div>
+<div class="flex justify-between py-1 border-b border-tertiary-container/20">
+<span class="text-tertiary">Material Utama:</span>
+<span class="font-medium text-primary" id="modalMaterial">Serat Bambu</span>
+</div>
+<div class="flex justify-between py-1 border-b border-tertiary-container/20">
+<span class="text-tertiary">Sertifikasi &amp; Keamanan:</span>
+<span class="font-medium text-status-paid">FDA Food Grade &amp; BPA Free</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="text-tertiary">Harga e-Katalog:</span>
+<span class="font-label-data-md text-label-data-md font-bold text-secondary" id="modalPrice">Rp95.000</span>
+</div>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-1">Deskripsi &amp; Panduan Rawat</h4>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed" id="modalDesc">
+          Kapasitas 1200ml, tahan microwave hingga 110°C, penutup kedap dengan strap silikon elastis.
+        </p>
+</div>
+<div class="pt-space-xs flex gap-space-sm">
+<button class="flex-1 py-3 rounded-full bg-surface-container text-on-surface font-body-emphasis text-body-emphasis hover:bg-surface-container-high transition-colors" onclick="closeSpecModal()">
+          Tutup
+        </button>
+<button class="flex-1 py-3 rounded-full bg-primary hover:bg-primary-hover text-on-primary font-body-emphasis text-body-emphasis transition-all flex items-center justify-center gap-1 shadow-sm" id="modalAddCartBtn">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span> Tambah Keranjang
+        </button>
+</div>
+</div>
+</div>
+<!-- Toast Notification Container for Cart Actions -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm rounded-xl shadow-xl flex items-center gap-space-sm" id="toastNotification">
+<span class="material-symbols-outlined text-inverse-primary text-[20px]">check_circle</span>
+<span class="font-body-sm text-body-sm font-medium" id="toastMessage">Produk berhasil ditambahkan ke keranjang!</span>
+</div>
+<script>
+    (function initCatalogLogic() {
+      let currentRoomFilter = 'Semua';
+      let currentMaterialFilter = 'Semua';
+      let currentSearchQuery = '';
+
+      const searchInput = document.getElementById('searchInput');
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+      const roomButtons = document.querySelectorAll('.room-filter-btn');
+      const materialButtons = document.querySelectorAll('.material-filter-btn');
+      const productCards = document.querySelectorAll('.product-card');
+      const noProductsFound = document.getElementById('noProductsFound');
+      const filterSummaryText = document.getElementById('filterSummaryText');
+      const resetAllFiltersBtn = document.getElementById('resetAllFilters');
+
+      function applyFilters() {
+        let visibleCount = 0;
+        const query = currentSearchQuery.trim().toLowerCase();
+
+        productCards.forEach(card => {
+          const room = card.getAttribute('data-room');
+          const material = card.getAttribute('data-material');
+          const name = card.getAttribute('data-name').toLowerCase();
+          const code = card.getAttribute('data-code').toLowerCase();
+
+          const roomMatch = (currentRoomFilter === 'Semua') || (room === currentRoomFilter);
+          const materialMatch = (currentMaterialFilter === 'Semua') || (material === currentMaterialFilter);
+          const searchMatch = !query || name.includes(query) || code.includes(query) || room.toLowerCase().includes(query) || material.toLowerCase().includes(query);
+
+          if (roomMatch && materialMatch && searchMatch) {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        if (filterSummaryText) {
+          filterSummaryText.textContent = `Menampilkan ${visibleCount} dari 10 produk ramah lingkungan`;
+        }
+
+        if (noProductsFound) {
+          if (visibleCount === 0) {
+            noProductsFound.classList.remove('hidden');
+            noProductsFound.classList.add('flex');
+          } else {
+            noProductsFound.classList.add('hidden');
+            noProductsFound.classList.remove('flex');
+          }
+        }
+      }
+
+      // Room button handlers
+      roomButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          roomButtons.forEach(b => {
+            b.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-semibold', 'shadow-sm');
+            b.classList.add('bg-surface-container-low', 'text-on-surface');
+          });
+          btn.classList.add('bg-primary-container', 'text-on-primary-container', 'font-semibold', 'shadow-sm');
+          btn.classList.remove('bg-surface-container-low');
+          currentRoomFilter = btn.getAttribute('data-room');
+          applyFilters();
+        });
+      });
+
+      // Material button handlers
+      materialButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          materialButtons.forEach(b => {
+            b.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-semibold', 'shadow-sm');
+            b.classList.add('bg-surface-container-low', 'text-on-surface');
+          });
+          btn.classList.add('bg-primary-container', 'text-on-primary-container', 'font-semibold', 'shadow-sm');
+          btn.classList.remove('bg-surface-container-low');
+          currentMaterialFilter = btn.getAttribute('data-material');
+          applyFilters();
+        });
+      });
+
+      // Live search input
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          currentSearchQuery = e.target.value;
+          if (currentSearchQuery.length > 0) {
+            clearSearchBtn.classList.remove('hidden');
+          } else {
+            clearSearchBtn.classList.add('hidden');
+          }
+          applyFilters();
+        });
+      }
+
+      if (clearSearchBtn) {
+        clearSearchBtn.addEventListener('click', () => {
+          searchInput.value = '';
+          currentSearchQuery = '';
+          clearSearchBtn.classList.add('hidden');
+          applyFilters();
+        });
+      }
+
+      window.resetFiltersProgrammatic = function() {
+        currentRoomFilter = 'Semua';
+        currentMaterialFilter = 'Semua';
+        currentSearchQuery = '';
+        if (searchInput) searchInput.value = '';
+        if (clearSearchBtn) clearSearchBtn.classList.add('hidden');
+
+        roomButtons.forEach(b => {
+          if (b.getAttribute('data-room') === 'Semua') {
+            b.classList.add('bg-primary-container', 'text-on-primary-container', 'font-semibold', 'shadow-sm');
+            b.classList.remove('bg-surface-container-low');
+          } else {
+            b.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-semibold', 'shadow-sm');
+            b.classList.add('bg-surface-container-low', 'text-on-surface');
+          }
+        });
+
+        materialButtons.forEach(b => {
+          if (b.getAttribute('data-material') === 'Semua') {
+            b.classList.add('bg-primary-container', 'text-on-primary-container', 'font-semibold', 'shadow-sm');
+            b.classList.remove('bg-surface-container-low');
+          } else {
+            b.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-semibold', 'shadow-sm');
+            b.classList.add('bg-surface-container-low', 'text-on-surface');
+          }
+        });
+
+        applyFilters();
+      };
+
+      if (resetAllFiltersBtn) {
+        resetAllFiltersBtn.addEventListener('click', window.resetFiltersProgrammatic);
+      }
+    })();
+
+    // Modal Interaction
+    let currentModalSku = '';
+    let currentModalName = '';
+
+    window.openSpecModal = function(sku, title, room, material, price, desc) {
+      currentModalSku = sku;
+      currentModalName = title;
+      document.getElementById('modalSku').innerText = sku;
+      document.getElementById('modalTitle').innerText = title;
+      document.getElementById('modalRoom').innerText = room;
+      document.getElementById('modalMaterial').innerText = material;
+      document.getElementById('modalPrice').innerText = price;
+      document.getElementById('modalDesc').innerText = desc;
+      
+      const modal = document.getElementById('specModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closeSpecModal = function() {
+      const modal = document.getElementById('specModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    document.getElementById('modalAddCartBtn').addEventListener('click', function() {
+      handleAddToCart(currentModalSku, currentModalName);
+      closeSpecModal();
+    });
+
+    // Toast notification handler
+    let toastTimeout = null;
+    window.handleAddToCart = function(sku, name) {
+      const toast = document.getElementById('toastNotification');
+      const toastMessage = document.getElementById('toastMessage');
+      
+      toastMessage.textContent = `${sku}: ${name} ditambahkan ke keranjang!`;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 3200);
+    };
+
+    window.copyConsultationEmail = function() {
+      const btnText = document.getElementById('emailBtnText');
+      btnText.textContent = "Mengunduh Panduan...";
+      setTimeout(() => {
+        btnText.textContent = "✓ Panduan Terunduh!";
+        setTimeout(() => {
+          btnText.textContent = "Unduh Panduan Hampers (PDF)";
+        }, 2500);
+      }, 800);
+    };
+  </script>
+</div></main><footer class="w-full bg-secondary text-surface-alabaster"><div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin pt-space-xl pb-space-lg"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl mb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="TerraMorf Logo" class="h-8 w-auto object-contain brightness-200" src="https://lh3.googleusercontent.com/aida/ALJJyrAl8SzDExgLlKvkwxpju_TrYOsWDYFU5AHY2wGhGJMfO6rji9fefFOcIdpD-JTlZmScV02qpRdCkSFpnlrpNwqst8Fpek2_z45E0sKP9vP11fxl1E205qre_88yOx8oqLg7evjZhT6Yk4l8h8murSYUyDnhHTGZHr4HYKbHZ9ySn_DLrXdgbYnHOVK_zsHykxmgxesYOmqVFFo1bhiihEpz-TZmlIVJ0wMvROd65BdYDw"/><span class="font-headline-md text-headline-md text-surface-bright tracking-tight">TerraMorf</span></div><p class="font-body-md text-body-md text-secondary-fixed opacity-90 max-w-md">Pelopor perabot dan gaya hidup sirkular berprinsip Japandi. Menggabungkan estetika hening Skandinavia dengan material terbarukan Nusantara tanpa jejak karbon berlebih.</p><div class="flex flex-wrap items-center gap-space-sm pt-space-xs"><span class="inline-flex items-center gap-1 font-label-data-sm text-label-data-sm bg-surface-alabaster/10 px-space-sm py-1 rounded-full text-secondary-fixed"><span class="material-symbols-outlined text-[14px]">verified</span> 100% Bebas BPA</span><span class="inline-flex items-center gap-1 font-label-data-sm text-label-data-sm bg-surface-alabaster/10 px-space-sm py-1 rounded-full text-secondary-fixed"><span class="material-symbols-outlined text-[14px]">inventory_2</span> Kemasan Kraft Terurai</span><span class="inline-flex items-center gap-1 font-label-data-sm text-label-data-sm bg-surface-alabaster/10 px-space-sm py-1 rounded-full text-secondary-fixed"><span class="material-symbols-outlined text-[14px]">recycling</span> Material Terverifikasi</span></div></div><div class="flex flex-col gap-space-sm"><h4 class="font-headline-sm text-headline-sm text-surface-bright mb-space-xs">Kategori Produk</h4><ul class="space-y-space-xs font-body-md text-body-md text-secondary-fixed opacity-80"><li><a class="hover:text-surface-bright transition-colors" data-path="katalog-produk" href="#">Dapur Berkelanjutan</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="katalog-produk" href="#">Ruang Makan Sirkular</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="katalog-produk" href="#">Kamar Mandi Alami</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="katalog-produk" href="#">Meja Kerja &amp; Belajar</a></li></ul></div><div class="flex flex-col gap-space-sm"><h4 class="font-headline-sm text-headline-sm text-surface-bright mb-space-xs">Kepatuhan Hukum</h4><ul class="space-y-space-xs font-body-md text-body-md text-secondary-fixed opacity-80"><li><a class="hover:text-surface-bright transition-colors" data-path="informasi-legal" href="#">Syarat &amp; Ketentuan</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="informasi-legal" href="#">Privasi UU No. 27/2022 (PDP)</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="informasi-legal" href="#">Prosedur Retur &amp; Garansi</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="informasi-legal" href="#">Regulasi PMSE PP 80/2019</a></li></ul></div><div class="flex flex-col gap-space-sm"><h4 class="font-headline-sm text-headline-sm text-surface-bright mb-space-xs">Newsletter Lestari</h4><p class="font-body-sm text-body-sm text-secondary-fixed opacity-80 mb-space-xs">Dapatkan buletin mingguan pengurangan limbah dan akses rilis produk edisi terbatas.</p><div class="flex flex-col gap-space-xs"><input class="w-full px-space-md py-space-xs rounded-lg bg-surface-alabaster text-on-surface placeholder:text-tertiary font-body-sm text-body-sm outline-none" placeholder="surel@anda.id" type="email"/><button class="w-full bg-primary-container hover:bg-primary-hover text-on-primary-container font-body-emphasis text-body-emphasis py-space-xs rounded-lg transition-colors">Daftar Surel</button></div></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-col md:flex-row items-center gap-space-md"><span class="font-label-data-sm text-label-data-sm text-secondary-fixed opacity-75">Metode Pembayaran Resmi:</span><div class="flex flex-wrap items-center gap-space-xs font-label-data-sm text-label-data-sm text-surface-alabaster"><span class="px-2 py-1 bg-surface-alabaster/10 rounded">QRIS</span><span class="px-2 py-1 bg-surface-alabaster/10 rounded">BCA VA</span><span class="px-2 py-1 bg-surface-alabaster/10 rounded">Mandiri VA</span><span class="px-2 py-1 bg-surface-alabaster/10 rounded">GoPay</span><span class="px-2 py-1 bg-surface-alabaster/10 rounded">OVO</span></div></div><p class="font-body-sm text-body-sm text-secondary-fixed opacity-70">© 2025 PT TerraMorf Alam Lestari (terramorf.id). Hak Cipta Dilindungi.</p></div></div></footer></body></html>
